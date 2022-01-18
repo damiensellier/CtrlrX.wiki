@@ -15,3 +15,5 @@
 [[Calling Protected Functions]]
 
 [[Toggle Menu]]
+
+[[MIDI Config Window]]
