@@ -13,3 +13,5 @@
 [[Invoking The Debugger]]
 
 [[Calling Protected Functions]]
+
+[[Toggle Menu]]
