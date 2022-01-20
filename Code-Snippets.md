@@ -17,3 +17,5 @@
 [[Toggle Menu]]
 
 [[MIDI Config Window]]
+
+[[Save and Load MIDI settings to ValueTree]]
