@@ -5,58 +5,76 @@ Note: I've included the last path that I saved files to here as well.  Just dele
 # Save to Value Tree
 
 ```
+--
+-- Called when data needs saving
+--
+saveStateData = function(--[[ ValueTree --]] stateData)
+
+saveAllBanks()
+
 -- Update ValueTree
+savePath = tostring(panel:getLabelComponent("filePathLabel"):getProperty("uiLabelText"))
+--savePath = "Testing"
+sessionMidiInDevice = panel:getProperty("panelMidiInputDevice")
+sessionMidiOutDevice = panel:getProperty("panelMidiOutputDevice")
+sessionMidiControlDevice = panel:getProperty("panelMidiControllerDevice")
+sessionMidiInDeviceChannel = panel:getProperty("panelMidiInputChannelDevice")
+sessionMidiOutDeviceChannel = panel:getProperty("panelMidiOutputChannelDevice")
+sessionMidiControlDeviceChannel = panel:getProperty("panelMidiControllerChannelDevice")
+sessionMidiInputFromHost = panel:getProperty("panelMidiInputFromHost")
+sessionMidiInputFromHostChannel = panel:getProperty("panelMidiInputChannelHost")
+sessionMidiOutputToHost = panel:getProperty("panelMidiOutputToHost")
+sessionMidiOutputToHostChannel = panel:getProperty("panelMidiOutputChannelHost")
+sessionMidiThruH2H = panel:getProperty("panelMidiThruH2H")
+sessionMidiThruH2HChannel = panel:getProperty("panelMidiThruH2HChannelize")
+sessionMidiThruH2D = panel:getProperty("panelMidiThruH2D")
+sessionMidiThruH2DChannel = panel:getProperty("panelMidiThruH2DChannelize")
+sessionMidiThruD2D = panel:getProperty("panelMidiThruD2D")
+sessionMidiThruD2DChannel = panel:getProperty("panelMidiThruD2DChannelize")
+sessionMidiThruD2H = panel:getProperty("panelMidiThruD2H")
+sessionMidiThruD2HChannel = panel:getProperty("panelMidiThruD2HChannelize")
 
-sessionMidiInDevice = panel:getPropertyString("panelMidiInputDevice")
-sessionMidiOutDevice = panel:getPropertyString("panelMidiOutputDevice")
-sessionMidiControlDevice = panel:getPropertyString("panelMidiControllerDevice")
-sessionMidiInDeviceChannel = panel:getPropertyString("panelMidiInputChannelDevice")
-sessionMidiOutDeviceChannel = panel:getPropertyString("panelMidiOutputChannelDevice")
-sessionMidiControlDeviceChannel = panel:getPropertyString("panelMidiControllerChannelDevice")
-sessionMidiInputFromHost = panel:getPropertyString("panelMidiInputFromHost")
-sessionMidiInputFromHostChannel = panel:getPropertyString("panelMidiInputChannelHost")
-sessionMidiOutputToHost = panel:getPropertyString("panelMidiOutputToHost")
-sessionMidiOutputToHostChannel = panel:getPropertyString("panelMidiOutputChannelHost")
-sessionMidiThruH2H = panel:getPropertyString("panelMidiThruH2H")
-sessionMidiThruH2HChannel = panel:getPropertyString("panelMidiThruH2HChannelize")
-sessionMidiThruH2D = panel:getPropertyString("panelMidiThruH2D")
-sessionMidiThruH2DChannel = panel:getPropertyString("panelMidiThruH2DChannelize")
-sessionMidiThruD2D = panel:getPropertyString("panelMidiThruD2D")
-sessionMidiThruD2DChannel = panel:getPropertyString("panelMidiThruD2DChannelize")
-sessionMidiThruD2H = panel:getPropertyString("panelMidiThruD2H")
-sessionMidiThruD2HChannel = panel:getPropertyString("panelMidiThruD2HChannelize")
+--vtTest = ValueTree("stateData2")
+
+stateData:setProperty("lastPath", savePath, nil)
+--stateData:addChild(vtTest, -1, nil)
+stateData:setProperty("lastPath", savePath, nil)
+stateData:setProperty("midiInDevice", sessionMidiInDevice, nil)
+stateData:setProperty("midiOutDevice", sessionMidiOutDevice, nil)
+stateData:setProperty("midiControlDevice", sessionMidiControlDevice, nil)
+stateData:setProperty("midiInDeviceChannel", sessionMidiInDeviceChannel, nil)
+stateData:setProperty("midiOutDeviceChannel", sessionMidiOutDeviceChannel, nil)
+stateData:setProperty("midiControlDeviceChannel", sessionMidiControlDeviceChannel, nil)
+stateData:setProperty("midiInputFromHost", sessionMidiInputFromHost, nil)
+stateData:setProperty("midiInputFromHostChannel", sessionMidiInputFromHostChannel, nil)
+stateData:setProperty("midiOutputToHost", sessionMidiOutputToHost, nil)
+stateData:setProperty("midiOutputToHostChannel", sessionMidiOutputToHostChannel, nil)
+stateData:setProperty("midiThruH2H", sessionmidiThruH2H, nil)
+stateData:setProperty("midiThruH2HChannel", sessionmidiThruH2HChannel, nil)
+stateData:setProperty("midiThruH2D", sessionmidiThruH2D, nil)
+stateData:setProperty("midiThruH2DChannel", sessionmidiThruH2DChannel, nil)
+stateData:setProperty("midiThruD2D", sessionmidiThruD2D, nil)
+stateData:setProperty("midiThruD2DChannel", sessionmidiThruD2DChannel, nil)
+stateData:setProperty("midiThruD2H", sessionmidiThruD2H, nil)
+stateData:setProperty("midiThruD2HChannel", sessionmidiThruD2HChannel, nil)
 
 
-vtSession = ValueTree("vtSession")
-vtSession:setProperty("lastPath", savePath, nil)
-vtSession:setProperty("midiInDevice", sessionMidiInDevice, nil)
-vtSession:setProperty("midiOutDevice", sessionMidiOutDevice, nil)
-vtSession:setProperty("midiControlDevice", sessionMidiControlDevice, nil)
-vtSession:setProperty("midiInDeviceChannel", sessionMidiInDeviceChannel, nil)
-vtSession:setProperty("midiOutDeviceChannel", sessionMidiOutDeviceChannel, nil)
-vtSession:setProperty("midiControlDeviceChannel", sessionMidiControlDeviceChannel, nil)
-vtSession:setProperty("midiInputFromHost", sessionMidiInputFromHost, nil)
-vtSession:setProperty("midiInputFromHostChannel", sessionMidiInputFromHostChannel, nil)
-vtSession:setProperty("midiOutputToHost", sessionMidiOutputToHost, nil)
-vtSession:setProperty("midiOutputToHostChannel", sessionMidiOutputToHostChannel, nil)
-vtSession:setProperty("midiThruH2H", sessionmidiThruH2H, nil)
-vtSession:setProperty("midiThruH2HChannel", sessionmidiThruH2HChannel, nil)
-vtSession:setProperty("midiThruH2D", sessionmidiThruH2D, nil)
-vtSession:setProperty("midiThruH2DChannel", sessionmidiThruH2DChannel, nil)
-vtSession:setProperty("midiThruD2D", sessionmidiThruD2D, nil)
-vtSession:setProperty("midiThruD2DChannel", sessionmidiThruD2DChannel, nil)
-vtSession:setProperty("midiThruD2H", sessionmidiThruD2H, nil)
-vtSession:setProperty("midiThruD2HChannel", sessionmidiThruD2HChannel, nil)
+end
 ```
 
 # Load From ValueTree
 
 ```
+--
+-- Called when data is restored
+--
+loadStateData = function(--[[ ValueTree --]] stateData)
+
 -- Read From ValueTree
 
-if vtSession:hasProperty("lastPath") then
-    savePath = vtSession:getProperty("lastPath")
-    panel:getLabelComponent("filePathLabel"):setText (savePath)
+if stateData:hasProperty("lastPath") then
+    savePath = stateData:getProperty("lastPath")
+    panel:getLabelComponent("filePathLabel"):setText(savePath)
 else
     savePath = L(File.getSpecialLocation(File.userDocumentsDirectory):getFullPathName())
              if (savePath:sub(-1) ~= '/' and savePath:sub(-1) ~= '\\') then
@@ -65,95 +83,99 @@ else
     panel:getLabelComponent("filePathLabel"):setText (savePath)
 end --if
 
-if vtSession:hasProperty("midiInDevice") then
-    sessionMidiInDevice = vtSession:getProperty("midiInDevice")
-    panel:setPropertyString("panelMidiInputDevice",sessionMidiInDevice)
+if stateData:hasProperty("midiInDevice") then
+    sessionMidiInDevice = stateData:getProperty("midiInDevice")
+    panel:setProperty("panelMidiInputDevice",sessionMidiInDevice)
 end --if
 
-if vtSession:hasProperty("midiOutDevice") then
-    sessionMidiOutDevice = vtSession:getProperty("midiOutDevice")
-    panel:setPropertyString("panelMidiOutputDevice",sessionMidiOutDevice)
+if stateData:hasProperty("midiOutDevice") then
+    sessionMidiOutDevice = stateData:getProperty("midiOutDevice")
+    panel:setProperty("panelMidiOutputDevice",sessionMidiOutDevice)
 end --if
 
-if vtSession:hasProperty("midiControlDevice") then
-    sessionMidiControlDevice = vtSession:getProperty("midiControlDevice")
-    panel:setPropertyString("panelMidiControllerDevice",sessionMidiControlDevice)
+if stateData:hasProperty("midiControlDevice") then
+    sessionMidiControlDevice = stateData:getProperty("midiControlDevice")
+    panel:setProperty("panelMidiControllerDevice",sessionMidiControlDevice)
 end --if
 
 
-if vtSession:hasProperty("midiInDeviceChannel") then
-    sessionMidiInDeviceChannel = vtSession:getProperty("midiInDeviceChannel")
-    panel:setPropertyString("panelMidiInputChannelDevice",sessionMidiInDeviceChannel)
+if stateData:hasProperty("midiInDeviceChannel") then
+    sessionMidiInDeviceChannel = stateData:getProperty("midiInDeviceChannel")
+    panel:setProperty("panelMidiInputChannelDevice",sessionMidiInDeviceChannel)
 end --if
 
-if vtSession:hasProperty("midiOutDeviceChannel") then
-    sessionMidiOutDeviceChannel = vtSession:getProperty("midiOutDeviceChannel")
-    panel:setPropertyString("panelMidiOutputChannelDevice",sessionMidiOutDeviceChannel)
+if stateData:hasProperty("midiOutDeviceChannel") then
+    sessionMidiOutDeviceChannel = stateData:getProperty("midiOutDeviceChannel")
+    panel:setProperty("panelMidiOutputChannelDevice",sessionMidiOutDeviceChannel)
 end --if
 
-if vtSession:hasProperty("midiControlDeviceChannel") then
-    sessionMidiControlDeviceChannel = vtSession:getProperty("midiControlDeviceChannel")
-    panel:setPropertyString("panelMidiControllerChannelDevice",sessionMidiControlDeviceChannel)
+if stateData:hasProperty("midiControlDeviceChannel") then
+    sessionMidiControlDeviceChannel = stateData:getProperty("midiControlDeviceChannel")
+    panel:setProperty("panelMidiControllerChannelDevice",sessionMidiControlDeviceChannel)
 end --if
 
-if vtSession:hasProperty("midiInputFromHost") then
-    sessionMidiInputFromHost = vtSession:getProperty("midiInputFromHost")
-    panel:setPropertyString("panelMidiInputFromHost",sessionMidiInputFromHost)
+if stateData:hasProperty("midiInputFromHost") then
+    sessionMidiInputFromHost = stateData:getProperty("midiInputFromHost")
+    panel:setProperty("panelMidiInputFromHost",sessionMidiInputFromHost)
 end --if
 
-if vtSession:hasProperty("midiInputFromHostChannel") then
-    sessionMidiInputFromHostChannel = vtSession:getProperty("midiInputFromHostChannel")
-    panel:setPropertyString("panelMidiInputChannelHost",sessionMidiInputFromHostChannel)
+if stateData:hasProperty("midiInputFromHostChannel") then
+    sessionMidiInputFromHostChannel = stateData:getProperty("midiInputFromHostChannel")
+    panel:setProperty("panelMidiInputChannelHost",sessionMidiInputFromHostChannel)
 end --if
 
-if vtSession:hasProperty("midiOutputToHost") then
-    sessionMidiOutputToHost = vtSession:getProperty("midiOutputToHost")
-    panel:setPropertyString("panelMidiOutputToHost",sessionMidiOutputToHost)
+if stateData:hasProperty("midiOutputToHost") then
+    sessionMidiOutputToHost = stateData:getProperty("midiOutputToHost")
+    panel:setProperty("panelMidiOutputToHost",sessionMidiOutputToHost)
 end --if
 
-if vtSession:hasProperty("midiOutputToHostChannel") then
-    sessionMidiOutputToHostChannel = vtSession:getProperty("midiOutputToHostChannel")
-    panel:setPropertyString("panelMidiOutputChannelHost",sessionMidiOutputToHostChannel)
+if stateData:hasProperty("midiOutputToHostChannel") then
+    sessionMidiOutputToHostChannel = stateData:getProperty("midiOutputToHostChannel")
+    panel:setProperty("panelMidiOutputChannelHost",sessionMidiOutputToHostChannel)
 end --if
 
-if vtSession:hasProperty("midiThruH2H") then
-    sessionMidiThruH2H = vtSession:getProperty("midiThruH2H")
-    panel:setPropertyString("panelMidiThruH2H",sessionMidiThruH2H)
+if stateData:hasProperty("midiThruH2H") then
+    sessionMidiThruH2H = stateData:getProperty("midiThruH2H")
+    panel:setProperty("panelMidiThruH2H",sessionMidiThruH2H)
 end --if
 
-if vtSession:hasProperty("midiThruH2HChannel") then
-    sessionMidiThruH2HChannel = vtSession:getProperty("midiThruH2HChannel")
-    panel:setPropertyString("panelMidiThruH2HChannelize",sessionMidiThruH2HChannel)
+if stateData:hasProperty("midiThruH2HChannel") then
+    sessionMidiThruH2HChannel = stateData:getProperty("midiThruH2HChannel")
+    panel:setProperty("panelMidiThruH2HChannelize",sessionMidiThruH2HChannel)
 end --if
 
-if vtSession:hasProperty("midiThruH2D") then
-    sessionMidiThruH2D = vtSession:getProperty("midiThruH2D")
-    panel:setPropertyString("panelMidiThruH2D",sessionMidiThruH2D)
+if stateData:hasProperty("midiThruH2D") then
+    sessionMidiThruH2D = stateData:getProperty("midiThruH2D")
+    panel:setProperty("panelMidiThruH2D",sessionMidiThruH2D)
 end --if
 
-if vtSession:hasProperty("midiThruH2DChannel") then
-    sessionMidiThruH2DChannel = vtSession:getProperty("midiThruH2DChannel")
-    panel:setPropertyString("panelMidiThruH2DChannelize",sessionMidiThruH2DChannel)
+if stateData:hasProperty("midiThruH2DChannel") then
+    sessionMidiThruH2DChannel = stateData:getProperty("midiThruH2DChannel")
+    panel:setProperty("panelMidiThruH2DChannelize",sessionMidiThruH2DChannel)
 end --if
 
-if vtSession:hasProperty("midiThruD2D") then
-    sessionMidiThruD2D = vtSession:getProperty("midiThruD2D")
-    panel:setPropertyString("panelMidiThruD2D",sessionMidiThruD2D)
+if stateData:hasProperty("midiThruD2D") then
+    sessionMidiThruD2D = stateData:getProperty("midiThruD2D")
+    panel:setProperty("panelMidiThruD2D",sessionMidiThruD2D)
 end --if
 
-if vtSession:hasProperty("midiThruD2DChannel") then
-    sessionMidiThruD2DChannel = vtSession:getProperty("midiThruD2DChannel")
-    panel:setPropertyString("panelMidiThruD2DChannelize",sessionMidiThruD2DChannel)
+if stateData:hasProperty("midiThruD2DChannel") then
+    sessionMidiThruD2DChannel = stateData:getProperty("midiThruD2DChannel")
+    panel:setProperty("panelMidiThruD2DChannelize",sessionMidiThruD2DChannel)
 end --if
 
-if vtSession:hasProperty("midiThruD2H") then
-    sessionMidiThruD2H = vtSession:getProperty("midiThruD2H")
-    panel:setPropertyString("panelMidiThruD2H",sessionMidiThruD2H)
+if stateData:hasProperty("midiThruD2H") then
+    sessionMidiThruD2H = stateData:getProperty("midiThruD2H")
+    panel:setProperty("panelMidiThruD2H",sessionMidiThruD2H)
 end --if
 
-if vtSession:hasProperty("midiThruD2HChannel") then
-    sessionMidiThruD2HChannel = vtSession:getProperty("midiThruD2HChannel")
-    panel:setPropertyString("panelMidiThruD2HChannelize",sessionMidiThruD2HChannel)
+if stateData:hasProperty("midiThruD2HChannel") then
+    sessionMidiThruD2HChannel = stateData:getProperty("midiThruD2HChannel")
+    panel:setProperty("panelMidiThruD2HChannelize",sessionMidiThruD2HChannel)
 end --if
 
+
+loadAllBanks()
+
+end
 ```
