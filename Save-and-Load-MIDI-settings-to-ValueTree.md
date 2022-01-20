@@ -2,7 +2,7 @@ I've just built a method to save and restore all of the MIDI parameters in the M
 
 Note: I've included the last path that I saved files to here as well.  Just delete this line if you don't need it.
 
-Save to Value Tree
+# Save to Value Tree
 
 ```
 -- Update ValueTree
@@ -49,7 +49,7 @@ vtSession:setProperty("midiThruD2H", sessionmidiThruD2H, nil)
 vtSession:setProperty("midiThruD2HChannel", sessionmidiThruD2HChannel, nil)
 ```
 
-And to reload
+# Load From ValueTree
 
 ```
 -- Read From ValueTree
