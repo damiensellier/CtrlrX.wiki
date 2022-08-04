@@ -19,3 +19,5 @@
 [[MIDI Config Window]]
 
 [[Save and Load MIDI settings to ValueTree]]
+
+[[Getting MIDI Device and Channel]]
