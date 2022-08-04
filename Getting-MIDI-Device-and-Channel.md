@@ -1,0 +1,16 @@
+By Proton - source https://ctrlr.org/forums/topic/lua-how-do-i-get-current-midi-outout-channel/#post-117820
+
+Simple LUA script where you check for those parameters in question, create 2 variables and assing the resulting values to them like so:
+
+```
+outDevice = panel:getProperty(“panelMidiOutputDevice”)
+outChannel = panel:getProperty(“panelMidiOutputChannelDevice”)
+
+console(“currentOutDevice = “..outDevice)
+console(“currentOutChannel = “..outChannel)
+```
+if you use console to see what the results are you should see something like this:
+```
+LUA>> currentOutDevice = YAMAHA-CS80-OUT
+LUA>> currentOutChannel = 1
+```
