@@ -11,7 +11,7 @@ for i = textStart, 43 do -- gets the title of the screen
         	text = text .. string.char(data:getByte(i))
     	end
 
-row1Text = string.format("%s%s","",text.."\160".."\n") --  extra space char is needed to keep the text in line with the graphics
+row1Text = string.format("%s\160\n",text) --  extra space char is needed to keep the text in line with the graphics
 
 ...
 
