@@ -7,7 +7,7 @@ ProgramSelect = function(mod,value,source)
     if source == 4 then
         local sName = L(mod:getName())
         local t = {"PROGRAM01", "PROGRAM02", "PROGRAM03", "PROGRAM04"} -- local table of 4 radio buttons
-        for i, v in pairs(t) do
+        for i, v in ipairs(t) do
             if sName == v then
                 local sysMess = string.format("F0 00 00 23 01 43 C1 00 %.2X F7", i - 1)
                 panel:sendMidiMessageNow(CtrlrMidiMessage(sysMess))
