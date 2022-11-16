@@ -21,3 +21,5 @@
 [[Save and Load MIDI settings to ValueTree]]
 
 [[Getting MIDI Device and Channel]]
+
+[[macOS CATALINA & ABOVE | Use OS native dialog widows]]
