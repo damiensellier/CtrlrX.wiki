@@ -22,4 +22,4 @@
 
 [[Getting MIDI Device and Channel]]
 
-[[macOS CATALINA & ABOVE | Use OS native dialog widows]]
+[[Uncheck OS native dialog widows (macOS Catalina & above)]]
