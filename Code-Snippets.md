@@ -22,4 +22,4 @@
 
 [[Getting MIDI Device and Channel]]
 
-[[Uncheck OS native dialog widows (macOS Catalina & above) | https://github.com/damiensellier/CtrlrX/wiki/Uncheck-OS-native-dialog-widows-(macOS-Catalina-&-above)]]
+[[Uncheck OS native dialog widows (macOS BigSur & above) | https://github.com/damiensellier/CtrlrX/wiki/Uncheck-OS-native-dialog-widows-(macOS-BigSur-&-above)]]
