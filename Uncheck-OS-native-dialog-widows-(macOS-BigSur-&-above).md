@@ -1,4 +1,4 @@
-The native macOS file dialog box for opening/save is no longer working for macOS Catalina and the more recent versions.
+The native macOS file dialog box for opening/save is no longer working for macOS BigSur and the more recent versions.
 The only way is to uncheck the native dialog window like this : 
 
 **EDIT > PREFERENCES > UNCHECK "Use OS native dialog windows"**
