@@ -12,6 +12,8 @@
 
 [[Invoking The Debugger]]
 
+[[Initialize MemoryBlock]]
+
 [[Calling Protected Functions]]
 
 [[Toggle Menu]]
