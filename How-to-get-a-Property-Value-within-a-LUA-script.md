@@ -20,12 +20,14 @@ This would be the proper way to go :
 
 `componentPropertyValue = panel:getModulatorByName(ModName):getComponent():getProperty("componentPropertyName")
 `
+
 For exemple : 
 
 ```
 valueGroupName = panel:getModulatorByName(ModName):getComponent():getProperty("componentGroupName")
 console("Displays valueGroupName : "..(valueGroupName))
 ```
+
 This will show your modulator value for property ID "componentGroupName"
 
 the property IDs are shown if you tick "**Display Property IDs instead of full descriptions**"
@@ -36,5 +38,6 @@ the property IDs are shown if you tick "**Display Property IDs instead of full d
 You should be able to get any property values from any modulators this way.
 
 Though, some parameters value requires to call Integers with getPropertyInt("") :
+
 `
 ParamCtrl1Index = panel:getModulatorByName(ModName):getPropertyInt("modulatorCustomIndex")`
