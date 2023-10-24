@@ -6,6 +6,8 @@
 
 [[nbsp in LUA]]
 
+[[How to get a Property Value from a LUA script]]
+
 [[Moving Components Around with LUA]]
 
 [[Radio Buttons without Infinite Looping]]
