@@ -14,9 +14,9 @@ Here is an exemple
 
 `yourFilteredScriptByOperationSource = function(mod,value,source)`
     `if source == 4 then -- 4 is for changedByGUI which is an action of the user on the panel GUI`
-
-
-https://github.com/RomanKubiak/ctrlr/blob/8aa00d82127acda42ad9ac9b7b479461e9436aa4/Source/Lua/CtrlrLuaManager.cpp#L1142
       `-- your script`
     `end`
 `end -- end of function`
+
+
+https://github.com/RomanKubiak/ctrlr/blob/8aa00d82127acda42ad9ac9b7b479461e9436aa4/Source/Lua/CtrlrLuaManager.cpp#L1142
