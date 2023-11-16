@@ -4,4 +4,6 @@ Welcome to the CtrlrX wiki! Please choose your topic from the sidebar on the rig
 
 [[Code Snippets]] for common tasks.
 
+[[dobo365 excellent startup guide to CTRLR | https://github.com/RomanKubiak/ctrlr/files/13347465/Ctrlr.-.Step.by.Step.-.v13.pdf]]
+
 [[FAQ]]
