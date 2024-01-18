@@ -10,13 +10,21 @@ pcall allows any LUA function to run in protected mode and allows us to throw cu
 In you LUA editor just run the PCALL function like this:
 
 `doSomething = function()`
+
  `if pcall(doSomethingTry) then`
+
 	`console("Success")`
+
  `else`
+
    `console("Fail")`
+
  `end`
+
 `end`
 
 `doSomethingTry = function()`
+
   `-- something smart`
+
 `end`
