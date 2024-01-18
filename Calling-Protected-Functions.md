@@ -6,3 +6,17 @@ I think we should use assert and pcall a lot more often in our code.  LUA doesn'
 
 pcall allows any LUA function to run in protected mode and allows us to throw custom errors, so as a worst case, it should just stop the function from running without crashing your LUA instance and more importantly the host.
 
+
+In you LUA editor just run the PCALL function like this:
+
+`doSomething = function()
+ if pcall(doSomethingTry) then
+	console("Success")
+ else
+   console("Fail")
+ end
+end
+
+doSomethingTry = function()
+  -- something smart
+end`
