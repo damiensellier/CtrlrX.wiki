@@ -29,3 +29,5 @@
 [[Variables for the "source" argument in LUA scripts]]
 
 [[Uncheck OS native dialog widows (macOS BigSur & above) | https://github.com/damiensellier/CtrlrX/wiki/Uncheck-OS-native-dialog-widows-(macOS-BigSur-&-above)]]
+
+[[Sending midiMessage failing on version 5.6]]
