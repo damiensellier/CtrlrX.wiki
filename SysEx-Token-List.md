@@ -1,3 +1,5 @@
+here is the list of different tokens with sysex messages (xx, y,ls,LS, ms,MS, r1,z5 etc) :<br>
+<br>
 if (s == "xx"){return (ByteValue);}<br>
 if (s.endsWith("y") && !s.startsWith("y")){return (ByteChannel4Bit);}<br>
 if (s.startsWith("k") || s.startsWith("p") || s.startsWith("n") || s.startsWith("o")){return (GlobalVariable);}<br>
