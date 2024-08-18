@@ -37,3 +37,5 @@
 [[Re‐Write uiCombo Contents from a Table]]
 
 [[Reset CTRLR if it crashes on startup]]
+
+[[Ctrlr MIDI Thru Capabilities]]
