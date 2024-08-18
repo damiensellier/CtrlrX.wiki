@@ -3,9 +3,11 @@ This is about the Ctrlr Midi Thru capabilities :
 https://github.com/RomanKubiak/ctrlr/discussions/542
 
 Plugin host -> Output device
+
 When the Panel is a VST this allows MIDI Notes from a DAW MIDI Track to pass THRU the Panel whilst still allowing the Panel function simultaneously as an Editor, sending SysEx or whatever. Very useful for a Synth Editor!
 
 Input Device -> Output Device and Input Device Channel set to All Channels
+
 This will allow a MIDI Keyboard setup as a Controller Device to pass MIDI Note On/Off on any MIDI Channel straight THRU to the MIDI Output Device. Useful for passing all Note ON/OFF on any Channel to a MultiTimbral Synth!
 
 IN Device -> OUT Device : "All messages that are received on the MIDI Input device of CTRLR will be copied to the selected output MIDI Device of CTRLR"
