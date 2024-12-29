@@ -7,4 +7,7 @@ Welcome to the CtrlrX wiki! Please choose your topic from the sidebar on the rig
 dobo365 excellent startup guide to CTRLR:
 https://github.com/RomanKubiak/ctrlr/files/13347465/Ctrlr.-.Step.by.Step.-.v13.pdf
 
+ctrlr.org is gone? Go back in time with Wayback Machine archive : 
+http://web.archive.org/web/20240708171052/https://ctrlr.org/panels/
+
 [[FAQ]]
