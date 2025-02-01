@@ -39,3 +39,5 @@
 [[Reset CTRLR if it crashes on startup]]
 
 [[Ctrlr MIDI Thru Capabilities]]
+
+[[Ctrlr.settings file location]]
