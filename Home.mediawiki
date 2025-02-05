@@ -2,6 +2,8 @@ Welcome to the CtrlrX wiki! Please choose your topic from the sidebar on the rig
 
 [[Guides to Building Ctrlr]]
 
+[[CtrlrX Lib Versions Limits]]
+
 [[Code Snippets]] for common tasks.
 
 dobo365 excellent startup guide to CTRLR:
