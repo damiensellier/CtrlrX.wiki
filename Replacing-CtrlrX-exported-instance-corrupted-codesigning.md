@@ -1,0 +1,1 @@
+`codesign -f -s - CtrlrX.vst3`
