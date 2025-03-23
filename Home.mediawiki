@@ -14,4 +14,6 @@ http://web.archive.org/web/20240708171052/https://ctrlr.org/panels/
 
 [[FAQ]]
 
+[[Whitelisting Ctrlr on macOS and avoid quarantine]]
+
 [[Replacing CtrlrX exported instance corrupted codesigning on macOS]]
