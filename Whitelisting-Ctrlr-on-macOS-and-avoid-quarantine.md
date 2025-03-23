@@ -3,7 +3,7 @@ Remove Quarantine Attribute Using Terminal: macOS may label applications downloa
 • Open the Terminal application.
 
 • Type the following command, but don’t press Enter yet:
-`xattr -cr`
+`xattr -cr `
 
 • After typing the command, drag and drop the “CtrlrX v5.6.30.2.app” into the Terminal window. This will automatically insert the app’s file path.
 
