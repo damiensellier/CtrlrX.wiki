@@ -61,23 +61,21 @@ errorTextTable = function(--[[ CtrlrModulator --]] mod, --[[ number --]] value, 
   local t = {}
   t[4] = "string"
 
-  local success, error = pcall(function()
+  local success, result = pcall(function()
     if t[5] ~= nil then
-      console(t[5])
-      return true -- Success: console was called
+      success()
     else
-      return nil, "t[5] is nil" -- Failure: t[5] is actually nil, weknow it :)
+      error("t[5] is nil") -- Force an error to stop pcall success.
     end
   end)
 
-
   if success then
-    return true -- pcall succeeded
+    console("t[5] value: " .. tostring(t[5]))
   else
-    console("Error in errorText: " .. tostring(error))
-    return nil -- pcall failed
+    console("Error in errorText: "..tostring(result))
   end
 
 end
+
 
 ```
