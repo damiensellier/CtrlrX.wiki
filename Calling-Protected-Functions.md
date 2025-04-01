@@ -56,7 +56,7 @@ end
 
 
 Exemple 2 : 
-
+```
 errorTextTable = function(--[[ CtrlrModulator --]] mod, --[[ number --]] value, --[[ number --]] source)
   local t = {}
   t[4] = "string"
@@ -79,3 +79,5 @@ errorTextTable = function(--[[ CtrlrModulator --]] mod, --[[ number --]] value, 
   end
 
 end
+
+```
