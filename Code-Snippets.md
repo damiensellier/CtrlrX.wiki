@@ -43,3 +43,5 @@
 [[Ctrlr.settings file location]]
 
 [[Whitelisting Ctrlr on macOS and avoid quarantine]]
+
+[[Returning LUA errors in warning window with utils.warnWindow()]]
