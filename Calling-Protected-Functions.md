@@ -34,24 +34,25 @@ In you LUA editor just run the PCALL function like this:
 
 
 Exemple 1 : 
+```
+errorText = function(--[[ CtrlrModulator --]] mod, --[[ number --]] value, --[[ number --]] source)
+  local success, err = pcall(function()
+    if value ~= nil then
+      console("value : " .. tostring(value))
+      return true -- Indicate success if console was called
+    else
+      return nil, "value is nil" -- Indicate failure
+    end
+  end)
 
-`errorText = function(--[[ CtrlrModulator --]] mod, --[[ number --]] value, --[[ number --]] source)`
-  `local success, err = pcall(function()`
-    `if value ~= nil then`
-      `console("value : " .. tostring(value))`
-      `return true -- Indicate success if console was called`
-    `else`
-      `return nil, "value is nil" -- Indicate failure`
-    `end`
-  `end)`
-
-  `if success then`
-    `return true -- Indicate success of the pcall`
-  `else`
-    `console("Error in errorText: " .. tostring(err))`
-    `return nil -- Indicate failure of the pcall`
-  `end`
-`end`
+  if success then
+    return true -- Indicate success of the pcall
+  else
+    console("Error in errorText: " .. tostring(err))
+    return nil -- Indicate failure of the pcall
+  end
+end
+```
 
 
 Exemple 2 : 
