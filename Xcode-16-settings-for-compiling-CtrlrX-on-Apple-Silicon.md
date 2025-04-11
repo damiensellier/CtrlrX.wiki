@@ -1,5 +1,7 @@
 # Projucer custom settings
+
 **Valid Architecture : arm64**
+
 **C++ version : C++ 14**
 
 # Xcode custom settings
