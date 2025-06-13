@@ -1,5 +1,7 @@
 If you need to get the value for a certain line/key/index from a uiFixedSlider or uiFixedImageSlider, the way would be to feed a lua table from the uiFixedSliderContent and look for the corresponding value of the Lua table key :
 
+https://github.com/RomanKubiak/ctrlr/discussions/719#discussioncomment-13454177
+
 
 `myMethod = function(--[[ CtrlrModulator --]] mod, --[[ number --]] value, --[[ number --]] source)`
     `local fixedContent = mod:getComponent():getProperty("uiFixedSliderContent")`
