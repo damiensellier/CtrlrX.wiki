@@ -1,4 +1,4 @@
-**For Ctrlr ** (v5.3 to v5.6.32)
+**For Ctrlr** (v5.3 to v5.6.32)
 
 WINDOWS : C:\Users_username_\AppData\RoamingCtrlr\Ctrlr.settings
 
