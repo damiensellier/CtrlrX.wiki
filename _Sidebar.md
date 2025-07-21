@@ -1,8 +1,8 @@
 ### Part I - Ctrlr/CtrlrX basics
-* I.1 [What is Ctrlr/CtrlrX?]
+* I.1 What is Ctrlr/CtrlrX?
 * I.2 Installing CtrlrX
-* I.2 [Ctrlr version history and links][Ctrlr archive]
-* I.3 CtrlrX versions history
+* I.3 [Ctrlr version history and links][Ctrlr archive]
+* I.4 CtrlrX versions history
 
 ### Part II - Building a simple ADSR control panel
 * II.1 Panel properties
