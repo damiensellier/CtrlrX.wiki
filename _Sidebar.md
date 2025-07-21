@@ -6,7 +6,7 @@
 
 [Ctrlr archive]: http://web.archive.org/web/20240708171052/https://ctrlr.org/panels/
 
-### Part II - Building a simple ADSR control panel
+### Part II - Building a simple ADSR panel
 * II.1 Panel properties
 * II.2 Modulator properties
 * II.3 Midi settings
@@ -17,6 +17,6 @@
 
 ### Part V - Advanced Lua programming
 
-### Part VI - Compiling and building CtrlrX
+### Part VI - Coding and building CtrlrX
 
 ### Part VII - Miscellaneous
