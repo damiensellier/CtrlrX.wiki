@@ -4,6 +4,7 @@
 * I.3 [Ctrlr version history and links][Ctrlr archive]
 * I.4 CtrlrX versions history
 * I.5 MacOS specifics
+> [https://github.com/damiensellier/CtrlrX/wiki/Whitelisting-Ctrlr-on-macOS-and-avoid-quarantine]
 * I.6 Ctrlr/CtrlrX and panels as plugins
 
 [Ctrlr archive]: http://web.archive.org/web/20240708171052/https://ctrlr.org/panels/
@@ -15,7 +16,11 @@
 
 ### III - Building a realistic panel
 
-### IV - Basic Lua programming
+### IV - Automating your panels
+* IV.1 Introduction to automation with Lua
+* IV.2 Basic elements of Lua programming
+* IV.3 Basic elements of Juce and Ctrlr objects programming
+* IV.4 Examples of basic Ctrlr methods
 
 ### V - Advanced Lua programming
 
