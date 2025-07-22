@@ -4,16 +4,18 @@
 **I.2 Installing CtrlrX**  
 
 **I.3 Ctrlr version history and links**
-* [Ctrlr old panels page][Ctrlr archive] 
+* [Ctrlr old panels page](http://web.archive.org/web/20240708171052/https://ctrlr.org/panels/) 
 
 **I.4 CtrlrX versions history**  
 
 **I.5 MacOS specifics**  
-* Test
+* [Whitelisting Ctrlr and avoid quarantine](https://github.com/damiensellier/CtrlrX/wiki/Whitelisting-Ctrlr-on-macOS-and-avoid-quarantine)
+* [Replacing CtrlrX exported instance corrupted codesigning on macOS](https://github.com/damiensellier/CtrlrX/wiki/Replacing-CtrlrX-exported-instance-corrupted-codesigning-on-macOS)
+* [AudioUnit Validation Test Command Line](https://github.com/damiensellier/CtrlrX/wiki/AudioUnit-Validation-Test-Command-Line)
+* [Xcode 16 settings for compiling CtrlrX on Apple Silicon](https://github.com/damiensellier/CtrlrX/wiki/Xcode-16-settings-for-compiling-CtrlrX-on-Apple-Silicon)
 
 **I.6 Ctrlr/CtrlrX and panels as plugins**  
 
-[Ctrlr archive]: http://web.archive.org/web/20240708171052/https://ctrlr.org/panels/
 
 ### II - Building a simple ADSR panel
 * II.1 Panel properties
