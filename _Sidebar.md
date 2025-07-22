@@ -3,6 +3,8 @@
 * I.2 Installing CtrlrX
 * I.3 [Ctrlr version history and links][Ctrlr archive]
 * I.4 CtrlrX versions history
+* I.5 MacOS specifics
+* I.6 Ctrlr/CtrlrX and panels as plugins
 
 [Ctrlr archive]: http://web.archive.org/web/20240708171052/https://ctrlr.org/panels/
 
