@@ -3,7 +3,8 @@
 
 **I.2 Installing CtrlrX**  
 
-**I.3 [Ctrlr version history and links][Ctrlr archive]**  
+**I.3 Ctrlr version history and links**
+* [Ctrlr old panels page][Ctrlr archive] 
 
 **I.4 CtrlrX versions history**  
 
