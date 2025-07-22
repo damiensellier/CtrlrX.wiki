@@ -4,7 +4,7 @@
 * I.3 [Ctrlr version history and links][Ctrlr archive]
 * I.4 CtrlrX versions history
 * I.5 MacOS specifics
-> [https://github.com/damiensellier/CtrlrX/wiki/Whitelisting-Ctrlr-on-macOS-and-avoid-quarantine]
+    * Test
 * I.6 Ctrlr/CtrlrX and panels as plugins
 
 [Ctrlr archive]: http://web.archive.org/web/20240708171052/https://ctrlr.org/panels/
