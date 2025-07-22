@@ -12,7 +12,7 @@
 * [Whitelisting Ctrlr and avoid quarantine](https://github.com/damiensellier/CtrlrX/wiki/Whitelisting-Ctrlr-on-macOS-and-avoid-quarantine)
 * [Replacing CtrlrX exported instance corrupted codesigning on macOS](https://github.com/damiensellier/CtrlrX/wiki/Replacing-CtrlrX-exported-instance-corrupted-codesigning-on-macOS)
 * [AudioUnit Validation Test Command Line](https://github.com/damiensellier/CtrlrX/wiki/AudioUnit-Validation-Test-Command-Line)
-* [Xcode 16 settings for compiling CtrlrX on Apple Silicon](https://github.com/damiensellier/CtrlrX/wiki/Xcode-16-settings-for-compiling-CtrlrX-on-Apple-Silicon)
+
 
 **I.6 Ctrlr/CtrlrX and panels as plugins**  
 
@@ -33,5 +33,9 @@
 ### V - Advanced Lua programming
 
 ### VI - Coding and building CtrlrX
+**VI.1 Windows**  
+
+**VI.2 MacOS**
+* [Xcode 16 settings for compiling CtrlrX on Apple Silicon](https://github.com/damiensellier/CtrlrX/wiki/Xcode-16-settings-for-compiling-CtrlrX-on-Apple-Silicon)
 
 ### VII - Miscellaneous
