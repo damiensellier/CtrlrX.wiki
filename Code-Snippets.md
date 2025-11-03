@@ -47,3 +47,5 @@
 [[Returning LUA errors in warning window with utils.warnWindow()]]
 
 [[LUA get value from a certain line with uiFixedSliderContent]]
+
+[[Bringing a Component to the front]]
