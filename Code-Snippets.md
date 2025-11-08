@@ -49,3 +49,5 @@
 [[LUA get value from a certain line with uiFixedSliderContent]]
 
 [[Bringing a Component to the front]]
+
+[[Hiding and unhiding layers depending on selected tab - useful for blocking modulators]]
