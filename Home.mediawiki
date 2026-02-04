@@ -21,3 +21,5 @@ http://web.archive.org/web/20240708171052/https://ctrlr.org/panels/
 [[AudioUnit Validation Test Command Line]]
 
 [[Xcode 16 settings for compiling CtrlrX on Apple Silicon]]
+
+[[FIX for missing panel resources (images etc) when migrating from Ctrlr to CtrlrX
