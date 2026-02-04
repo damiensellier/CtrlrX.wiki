@@ -22,4 +22,4 @@ http://web.archive.org/web/20240708171052/https://ctrlr.org/panels/
 
 [[Xcode 16 settings for compiling CtrlrX on Apple Silicon]]
 
-[[FIX for missing panel resources (images etc) when migrating from Ctrlr to CtrlrX]]
+[[FIX for missing panel resources images etc when migrating from Ctrlr to CtrlrX]]
