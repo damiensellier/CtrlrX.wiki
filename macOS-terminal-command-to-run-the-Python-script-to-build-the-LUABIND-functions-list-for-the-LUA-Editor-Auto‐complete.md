@@ -1,1 +1,1 @@
-python3 luabind_parser.py  Source/ Source/Resources/XML/LuaAPI.xml
+`python3 luabind_parser.py  Source/ Source/Resources/XML/LuaAPI.xml`
