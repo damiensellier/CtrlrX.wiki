@@ -38,8 +38,6 @@
 
 [[Ctrlr MIDI Thru Capabilities]]
 
-[[Whitelisting Ctrlr on macOS and avoid quarantine]]
-
 [[Returning LUA errors in warning window with utils.warnWindow()]]
 
 [[LUA get value from a certain line with uiFixedSliderContent]]
